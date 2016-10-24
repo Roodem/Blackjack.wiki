@@ -1,1 +1,1 @@
-https://discord.gg/t9ADv
+Groep_1
