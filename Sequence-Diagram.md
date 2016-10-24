@@ -10,5 +10,5 @@ http://imgur.com/cU280N4<br>
 http://imgur.com/UR2VSET<br>
 http://imgur.com/1rmSpbj<br>
 
-Class Game
-![](https://gyazo.com/38d887018550c285e78233d1a120a9e6)
+Class Game:
+https://gyazo.com/38d887018550c285e78233d1a120a9e6
