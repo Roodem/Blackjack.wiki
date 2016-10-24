@@ -1,11 +1,7 @@
 Class Admin:<br><br>
-
 http://imgur.com/AUBsVO1<br>
 http://imgur.com/jYR3XHo<br>
-
-
 Class player:<br><br>
-
 http://imgur.com/O0gIyQJ<br>
 http://imgur.com/QOQWCyq<br>
 http://imgur.com/NNFJPOU<br>
