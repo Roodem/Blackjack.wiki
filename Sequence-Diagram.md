@@ -1,7 +1,7 @@
-Class Admin:<br><br>
+Class Admin:<br>
 http://imgur.com/AUBsVO1<br>
 http://imgur.com/jYR3XHo<br><br>
-Class player:<br><br>
+Class player:<br>
 http://imgur.com/O0gIyQJ<br>
 http://imgur.com/QOQWCyq<br>
 http://imgur.com/NNFJPOU<br>
