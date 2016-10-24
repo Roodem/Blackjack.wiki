@@ -1,5 +1,7 @@
 # Wireframes voor BlackJack 
 
+![alt text](wireframe_iamges/AdminBeheer.png)
+
 ### Splash Screen
 [[http://imgur.com/USd364x]]
 
