@@ -5,5 +5,5 @@ Activity Diagram Game
 Activity Diagram accountbeheer:
 Log in:
 
-Hoofdgebruiker maakt een nieuw account:
+Hoofdgebruiker maakt een nieuw account:<br>
 https://gyazo.com/71c5a64e1127d553ce5f5c72c14f6232
