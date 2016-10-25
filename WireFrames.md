@@ -3,10 +3,10 @@
 [[wireframe_iamges/AdminBeheer.png]]
 
 ### Splash Screen
-[[http://imgur.com/USd364x]]
+startscherm:[[http://imgur.com/USd364x]]
 
 
-[[http://imgur.com/h8mKwEp]]
+profiel kizen:[[http://imgur.com/h8mKwEp]]
 
 
 spel start
