@@ -12,7 +12,7 @@
  * Hand
  * deck
  * player
-* [WireFrames]
+* WireFrames
  * [Start Scherm]
  * [Profiel Kiezen]
  * [Spel Start]
