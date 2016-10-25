@@ -1,5 +1,6 @@
 # BlackJack
 * [Home][home]
+* [Functionele vereisten][func_eis]
 * [MileStones][MileStones]
 * [Activity diagrams][Activity]
  * [SpelVerloop]
