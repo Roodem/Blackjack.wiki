@@ -1,0 +1,1 @@
+![speler verwijderen](http://i.imgur.com/IivIMQf.png)
