@@ -1,7 +1,7 @@
 # BlackJack
-* [Home][home]
-* [Functionele vereisten][func_eis]
-* [MileStones][MileStones]
+* Home
+* Functionele vereisten
+* MileStones
 * Activity diagrams
  * [SpelVerloop]
  * [Admin Login]
