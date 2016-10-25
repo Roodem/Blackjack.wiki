@@ -1,3 +1,9 @@
 http://imgur.com/a/6G4ux
 
-Activity Diagram Blackjack Groep 1 
+Activity Diagram Game 
+
+Activity Diagram accountbeheer:
+Log in:
+
+Hoofdgebruiker maakt een nieuw account:
+https://gyazo.com/71c5a64e1127d553ce5f5c72c14f6232
