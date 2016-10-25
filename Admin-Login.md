@@ -1,4 +1,4 @@
-Admin log in:
+Admin login:
 ![](http://i.imgur.com/ExKDvnn.png)<br>
 Admin maakt een nieuw account:<br>
 ![](https://i.gyazo.com/536335ca3fb9f59120d9f0f923640e61.png)<br>
