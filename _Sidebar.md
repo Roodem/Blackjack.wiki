@@ -16,5 +16,5 @@
 [home]: https://github.com/myproject/wiki/Home
 [MileStones]: https://github.com/myproject/wiki/Technical-documentation
 [Sequence]: https://github.com/myproject/wiki/User-manual
-[Activity]:https://github.com/myproject/wiki/Home
+[Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
 [wireframe]:https://github.com/myproject/wiki/Home
