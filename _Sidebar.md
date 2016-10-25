@@ -23,3 +23,4 @@
 [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
 [SpelVerloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
 [Hand]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
+[func_eis]:https://github.com/Roodem/Blackjack/wiki/Functionele-vereisten
