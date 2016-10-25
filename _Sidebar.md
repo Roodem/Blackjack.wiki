@@ -8,7 +8,7 @@
  * GebruikerBeheer
 * [Sequence Diagrams][Sequence]
  * Game
- * hand
+ * [Hand]
  * deck
  * player
 * [WireFrames][wireframe]
@@ -21,3 +21,4 @@
 [Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
 [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
 [SpelVerloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
+[Hand]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
