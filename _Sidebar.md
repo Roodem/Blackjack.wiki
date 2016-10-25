@@ -3,7 +3,7 @@
 * [MileStones][MileStones]
 * [Activity diagrams][Activity]
  * SpelVerloop
- * Admin Login[Admin Login]
+ * [Admin Login]
  * Historiek/Log
  * GebruikerBeheer
 * [Sequence Diagrams][Sequence]
