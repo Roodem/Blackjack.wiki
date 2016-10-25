@@ -20,4 +20,4 @@
 [wireframe]:https://github.com/myproject/wiki/Home
 [Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
 [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
-[SpelVerloop]:
+[SpelVerloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
