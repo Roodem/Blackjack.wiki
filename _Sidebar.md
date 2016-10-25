@@ -1,0 +1,20 @@
+# BlackJack
+* [Home][home]
+* [MileStones][MileStones]
+* [Activity diagrams][Activity]
+ * SpelVerloop
+ * Admin Login
+ * Historiek/Log
+ * GebruikerBeheer
+* [Sequence Diagrams][Sequence]
+ * Game
+ * hand
+ * deck
+ * player
+* [WireFrames][wireframe]
+
+[home]: https://github.com/myproject/wiki/Home
+[MileStones]: https://github.com/myproject/wiki/Technical-documentation
+[Sequence]: https://github.com/myproject/wiki/User-manual
+[Activity]:https://github.com/myproject/wiki/Home
+[wireframe]:https://github.com/myproject/wiki/Home
