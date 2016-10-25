@@ -6,7 +6,7 @@
  * [SpelVerloop]
  * [Admin Login]
  * [Historiek/Log]
- * GebruikerBeheer
+ * [Gebruiker Login]
 * [Sequence Diagrams][Sequence]
  * Game
  * Hand
@@ -43,3 +43,4 @@
 [Speler Aanmaken]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-Speler-Aanmaken
 [Speler Verwijderen]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-speler-verwijderen
 [Credits Toevoegen]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-Credtis-Toevoegen
+[Gebruiker Login]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Gebruiker-Login
