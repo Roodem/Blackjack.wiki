@@ -3,7 +3,7 @@
 * [MileStones][MileStones]
 * [Activity diagrams][Activity]
  * SpelVerloop
- * Admin Login
+ * Admin Login[Admin Login]
  * Historiek/Log
  * GebruikerBeheer
 * [Sequence Diagrams][Sequence]
@@ -18,3 +18,4 @@
 [Sequence]: https://github.com/myproject/wiki/User-manual
 [Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
 [wireframe]:https://github.com/myproject/wiki/Home
+[Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
