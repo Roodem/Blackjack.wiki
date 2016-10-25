@@ -1,5 +1,5 @@
 # BlackJack
-* Home
+* [Home]
 * Functionele vereisten
 * MileStones
 * Activity diagrams
@@ -24,7 +24,7 @@
  * [Credits Toevoegen]
 
 
-[home]: https://github.com/myproject/wiki/Home
+[home]:https://github.com/Roodem/Blackjack/wiki
 [MileStones]: https://github.com/myproject/wiki/Technical-documentation
 [Sequence]: https://github.com/myproject/wiki/User-manual
 [Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
