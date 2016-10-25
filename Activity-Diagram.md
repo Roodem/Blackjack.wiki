@@ -13,3 +13,6 @@ Hoofdgebruiker Sluit accountbeheer af:<br>
 ![](https://i.gyazo.com/b65129c7c5ec3fd448a03c1ae4eb1280.png) <br>
 Hoofdgebruiker verwijdert speler<br>
 ![](http://i.imgur.com/0fojKVj.png)<br>
+
+Historiek Log
+![BJ_ACT_Log/historiek](http://i.imgur.com/o9dVnIh.png)
