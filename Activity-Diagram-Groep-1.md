@@ -7,7 +7,7 @@ Log in:
 http://imgur.com/ExKDvnn<br>
 
 Hoofdgebruiker maakt een nieuw account:<br>
-https://gyazo.com/536335ca3fb9f59120d9f0f923640e61<br>
+![(https://gyazo.com/536335ca3fb9f59120d9f0f923640e61)]<br>
 Hoofdgebruiker voegt credits toe:<br>
 https://gyazo.com/90a04d24023e6b14f56aadf0a9037fd7<br>
 Hoofdgebruiker Sluit accountbeheer af:<br>
