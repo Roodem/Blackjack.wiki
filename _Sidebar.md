@@ -13,15 +13,15 @@
  * deck
  * player
 * [WireFrames]
- * Start Scherm
- * Profiel Kiezen
- * Spel Start
- * Player: Action,Hit en Stand
- * Game/Resolve
- * Beheer Login
- * Speler Aanmaken
- * Speler Verwijderen
- * Credits Toevoegen
+ * [Start Scherm]
+ * [Profiel Kiezen]
+ * [Spel Start]
+ * [Player: Action,Hit en Stand]
+ * [Game/Resolve]
+ * [Beheer Login]
+ * [Speler Aanmaken]
+ * [Speler Verwijderen]
+ * [Credits Toevoegen]
 
 
 [home]: https://github.com/myproject/wiki/Home
