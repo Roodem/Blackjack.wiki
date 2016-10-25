@@ -2,7 +2,7 @@
 * [Home][home]
 * [MileStones][MileStones]
 * [Activity diagrams][Activity]
- * SpelVerloop
+ * [SpelVerloop]
  * [Admin Login]
  * [Historiek/Log]
  * GebruikerBeheer
@@ -20,3 +20,4 @@
 [wireframe]:https://github.com/myproject/wiki/Home
 [Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
 [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
+[SpelVerloop]:
