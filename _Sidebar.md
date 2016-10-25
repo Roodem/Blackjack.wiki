@@ -4,7 +4,7 @@
 * [Activity diagrams][Activity]
  * SpelVerloop
  * [Admin Login]
- * Historiek/Log
+ * [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
  * GebruikerBeheer
 * [Sequence Diagrams][Sequence]
  * Game
