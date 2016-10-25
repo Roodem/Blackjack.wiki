@@ -1,4 +1,3 @@
-Loginsysteem Admin:<br>
 Admin log in:
 ![](http://i.imgur.com/ExKDvnn.png)<br>
 Admin maakt een nieuw account:<br>
