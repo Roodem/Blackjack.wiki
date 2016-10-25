@@ -18,5 +18,6 @@ Hand shuffle()
 ![](http://i.imgur.com/CzQ53EN.png)
 
 Hand addCard()
+
 ![](http://i.imgur.com/okvzF68.png)
 
