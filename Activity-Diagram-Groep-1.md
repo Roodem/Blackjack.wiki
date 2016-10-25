@@ -1,6 +1,6 @@
-http://imgur.com/a/6G4ux
 
-Activity Diagram Game 
+Activity Diagram Game <br>
+http://imgur.com/a/6G4ux<br>
 
 Activity Diagram accountbeheer:<br>
 Log in:
