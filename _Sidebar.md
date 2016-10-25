@@ -2,7 +2,7 @@
 * [Home][home]
 * [Functionele vereisten][func_eis]
 * [MileStones][MileStones]
-* [Activity diagrams][Activity]
+* Activity diagrams
  * [SpelVerloop]
  * [Admin Login]
  * [Historiek/Log]
