@@ -57,3 +57,8 @@
 [Game(ArrayList<Player>players)]:https://i.gyazo.com/38d887018550c285e78233d1a120a9e6.png
 [Game : cardDistribution()]:https://i.gyazo.com/e8a85d1f77ef0496952c30fa15a15c5e.png
 [Game : dealerHit()]:https://i.gyazo.com/ae4ce042677a76e03cacc5ee6ccef5ec.png
+[Game : dealerStand()]:https://i.gyazo.com/1ea125ac22fa27a9b83fa67a3211867f.png
+[Game : playerHit()]:https://i.gyazo.com/5b6b23db91e3ce05299ef48698865480.png
+[Game : playerStand()]:https://i.gyazo.com/b2965364f0e8acf8c57d32199ea26265.png
+[Game : distributePayment()]:https://i.gyazo.com/414da7dac17235dc3f842ebb401fc2c4.png
+[Game : evaluateGame()]:https://i.gyazo.com/a0c24f365f971287df9973a90cbb689e.png
