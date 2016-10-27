@@ -4,8 +4,7 @@
 * MileStones
 * [ERD diagram]
 * Activity diagrams
- * SpelVerloop
-    
+ * [SpelVerloop]
  * Admin Login
     
  * Historiek/Log
@@ -85,3 +84,5 @@
 [Admin voegt credits toe]:https://i.gyazo.com/90a04d24023e6b14f56aadf0a9037fd7.png
 [Admin Sluit accountbeheer af]:https://i.gyazo.com/b65129c7c5ec3fd448a03c1ae4eb1280.png
 [Admin verwijdert speler]:http://i.imgur.com/cnVgqCV.png
+
+[SpelVerloop]:http://i.imgur.com/1yNrc92.png
