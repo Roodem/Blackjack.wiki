@@ -18,8 +18,10 @@
     * [Game : distributePayment()]
     * [Game : evaluateGame()]
  * Hand
- * deck
- * player
+ * Deck
+ * Player
+    * [Player : Player(icon : Icon, nickname : String, int : balance)]
+    * [Player : editIcon(icon : String)]
  * Admin
    * [Admin : Admin(String, String, icon, String, int)]
 * WireFrames
@@ -63,3 +65,6 @@
 [Game : distributePayment()]:https://i.gyazo.com/414da7dac17235dc3f842ebb401fc2c4.png
 [Game : evaluateGame()]:https://i.gyazo.com/a0c24f365f971287df9973a90cbb689e.png
 [Admin : Admin(String, String, icon, String, int)]:http://i.imgur.com/jYR3XHo.png
+
+[Player : Player(icon : Icon, nickname : String, int : balance)]:http://i.imgur.com/NNFJPOU.png
+[Player : editIcon(icon : String)]:http://i.imgur.com/UR2VSET.png
