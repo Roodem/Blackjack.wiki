@@ -1,7 +1,10 @@
 # BlackJack
 * [Home]
-* Functionele vereisten
 * MileStones
+ * InLoginSysteem
+ * Gebruikers Beheer
+ * Historiek
+ * Spel Verloop
 * [ERD diagram]
 * Activity diagrams
  * [SpelVerloop]
