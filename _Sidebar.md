@@ -12,7 +12,7 @@
     * [Admin Sluit accountbeheer af]
     * [Admin verwijdert speler]
  * [Historiek/Log]
- * Gebruiker Login
+ * [Gebruiker Login]
 
 * Sequence Diagrams
  * Game Class
@@ -87,3 +87,5 @@
 [SpelVerloop]:http://i.imgur.com/1yNrc92.png
 
 [Historiek/Log]:http://i.imgur.com/o9dVnIh.png
+
+[Gebruiker Login]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram%3A-Gebruiker-Login/_edit
