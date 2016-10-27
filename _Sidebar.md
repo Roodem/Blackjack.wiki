@@ -6,15 +6,15 @@
 * Activity diagrams
  * [SpelVerloop]
  * Admin Login
-    
- * Historiek/Log
-    
- * Gebruiker Login
     * [Admin login]
     * [Admin maakt een nieuw account]
     * [Admin voegt credits toe]
     * [Admin Sluit accountbeheer af]
     * [Admin verwijdert speler]
+ * Historiek/Log
+    
+ * Gebruiker Login
+
 * Sequence Diagrams
  * Game Class
     * [Game(ArrayList<Player>players)]
