@@ -17,12 +17,12 @@
     * [Game : playerStand()]
     * [Game : distributePayment()]
     * [Game : evaluateGame()]
- * Hand
- * Deck
- * Player
+ * Hand Class
+ * Deck Class
+ * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
- * Admin
+ * Admin Class
    * [Admin : Admin(String, String, icon, String, int)]
 * WireFrames
  * [Start Scherm]
