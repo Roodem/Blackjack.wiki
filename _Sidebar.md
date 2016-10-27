@@ -2,6 +2,7 @@
 * [Home]
 * Functionele vereisten
 * MileStones
+* [ERD diagram]
 * Activity diagrams
  * [SpelVerloop]
  * [Admin Login]
@@ -68,3 +69,5 @@
 
 [Player : Player(icon : Icon, nickname : String, int : balance)]:http://i.imgur.com/NNFJPOU.png
 [Player : editIcon(icon : String)]:http://i.imgur.com/UR2VSET.png
+
+[ERD diagram]:https://github.com/Roodem/Blackjack/wiki/ERD-schema
