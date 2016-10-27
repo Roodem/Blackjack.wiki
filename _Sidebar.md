@@ -5,8 +5,7 @@
 * [ERD diagram]
 * Activity diagrams
  * [SpelVerloop]
- * Admin Login
-    * [Admin login]
+ * [Admin Login]
     * [Admin maakt een nieuw account]
     * [Admin voegt credits toe]
     * [Admin Sluit accountbeheer af]
