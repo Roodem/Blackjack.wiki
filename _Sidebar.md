@@ -11,8 +11,7 @@
     * [Admin voegt credits toe]
     * [Admin Sluit accountbeheer af]
     * [Admin verwijdert speler]
- * Historiek/Log
-    
+ * [Historiek/Log]
  * Gebruiker Login
 
 * Sequence Diagrams
@@ -86,3 +85,5 @@
 [Admin verwijdert speler]:http://i.imgur.com/cnVgqCV.png
 
 [SpelVerloop]:http://i.imgur.com/1yNrc92.png
+
+[Historiek/Log]:http://i.imgur.com/o9dVnIh.png
