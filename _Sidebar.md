@@ -9,14 +9,14 @@
  * [Gebruiker Login]
 * [Sequence Diagrams][Sequence]
  * Game Class
-   * [Game(ArrayList<Player>players)]
-   * [Game : cardDistribution()]
-   * [Game : dealerHit()]
-   * [Game : dealerStand()]
-   * [Game : playerHit()]
-   * [Game : playerStand()]
-   * [Game : distributePayment()]
-   * [Game : evaluateGame()]
+    * [Game(ArrayList<Player>players)]
+    * [Game : cardDistribution()]
+    * [Game : dealerHit()]
+    * [Game : dealerStand()]
+    * [Game : playerHit()]
+    * [Game : playerStand()]
+    * [Game : distributePayment()]
+    * [Game : evaluateGame()]
  * Hand
  * deck
  * player
