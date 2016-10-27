@@ -14,4 +14,3 @@ Class Game:<br>
 ![Game : playerStand()](https://i.gyazo.com/b2965364f0e8acf8c57d32199ea26265.png)<br>
 ![Game : distributePayment()](https://i.gyazo.com/414da7dac17235dc3f842ebb401fc2c4.png)<br>
 ![Game : evaluateGame()](https://i.gyazo.com/a0c24f365f971287df9973a90cbb689e.png)<br>
-![Game : getDate()](https://i.gyazo.com/6dbb1b4126574c1970a2593abcab7b3c.png)<br>
