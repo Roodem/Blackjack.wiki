@@ -88,4 +88,4 @@
 
 [Historiek/Log]:http://i.imgur.com/o9dVnIh.png
 
-[Gebruiker Login]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram%3A-Gebruiker-Login/_edit
+[Gebruiker Login]:http://i.imgur.com/WhgPxHb.png
