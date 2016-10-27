@@ -7,7 +7,7 @@
  * [Admin Login]
  * [Historiek/Log]
  * [Gebruiker Login]
-* [Sequence Diagrams][Sequence]
+* Sequence Diagrams
  * Game Class
     * [Game(ArrayList<Player>players)]
     * [Game : cardDistribution()]
