@@ -1,14 +1,9 @@
 Class Admin:<br>
-![setCredits()](http://i.imgur.com/AUBsVO1.png)<br>
 ![Admin : Admin(String, String, icon, String, int)](http://i.imgur.com/jYR3XHo.png)<br><br>
+
 Class Player:<br>
-![Player : getBalance()](http://i.imgur.com/O0gIyQJ.png)<br>
-![Player : setBalance(int)](http://i.imgur.com/QOQWCyq.png)<br>
 ![Player : Player(icon : Icon, nickname : String, int : balance)](http://i.imgur.com/NNFJPOU.png)<br>
-![Player : getStatus()](http://i.imgur.com/uWF0iqX.png)<br>
-![Player : getHand()](http://i.imgur.com/cU280N4.png)<br>
 ![Player : editIcon(icon : String)](http://i.imgur.com/UR2VSET.png)<br>
-![Player : setStatus(status : GameStatus)](http://i.imgur.com/1rmSpbj.png)<br>
 
 Class Game:<br>
 ![Game(ArrayList<Player>players)](https://i.gyazo.com/38d887018550c285e78233d1a120a9e6.png)<br>
