@@ -1,7 +1,7 @@
 # BlackJack
 * [Home]
 * MileStones
- * InLoginSysteem
+ * InLogin Systeem
  * Gebruikers Beheer
  * Historiek
  * Spel Verloop
