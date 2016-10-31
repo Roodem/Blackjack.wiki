@@ -19,7 +19,6 @@
     * [Admin verwijdert speler]
  * [Historiek/Log]
  * [Gebruiker Login]
-
 * Sequence Diagrams
  * Game Class
     * [Game(ArrayList<Player>players)]
