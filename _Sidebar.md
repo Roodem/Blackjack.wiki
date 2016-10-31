@@ -5,6 +5,10 @@
  * Gebruikers Beheer
  * Historiek
  * Spel Verloop
+* Use Case Diagrams
+ * [Gebruikers]
+ * [Spelverloop]
+ * [Start applicatie]
 * [ERD diagram]
 * Activity diagrams
  * [SpelVerloop]
@@ -91,3 +95,7 @@
 [Historiek/Log]:http://i.imgur.com/o9dVnIh.png
 
 [Gebruiker Login]:http://i.imgur.com/WhgPxHb.png
+
+[Gebruikers]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Gebruikers
+[Spelverloop]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Spelverloop
+[Start Applicatie]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Start-applicatie
