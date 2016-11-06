@@ -6,6 +6,7 @@
  * [Historiek]
  * [Spel Verloop]
 * [Deployment Diagrams]
+* [Klassen Diagram]
 * Use Case Diagrams
  * [Gebruikers]
  * [Spelverloop]
