@@ -21,6 +21,9 @@
  * [Historiek/Log]
  * [Gebruiker Login]
 * Sequence Diagrams
+ * Admin Class
+   * [Admin : Admin(String, String, icon, String, int)]
+ * Deck Class
  * Game Class
     * [Game(ArrayList<Player>players)]
     * [Game : cardDistribution()]
@@ -31,12 +34,10 @@
     * [Game : distributePayment()]
     * [Game : evaluateGame()]
  * Hand Class
- * Deck Class
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
- * Admin Class
-   * [Admin : Admin(String, String, icon, String, int)]
+
 * WireFrames
  * [Start Scherm]
  * [Profiel Kiezen]
