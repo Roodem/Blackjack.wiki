@@ -1,10 +1,10 @@
 # BlackJack
 * [Home]
 * MileStones
- * InLogin Systeem
+ * [InLogin Systeem]
  * [GebruikerBeheer]
- * Historiek
- * Spel Verloop
+ * [Historiek]
+ * [Spel Verloop]
 * [Deployment Diagrams]
 * Use Case Diagrams
  * [Gebruikers]
@@ -102,4 +102,8 @@
 
 [Deployment Diagrams]:https://github.com/Roodem/Blackjack/wiki/Deployment-Diagram
 
+
+[InLogin Systeem]:https://github.com/Roodem/Blackjack/milestone/1
 [GebruikerBeheer]:https://github.com/Roodem/Blackjack/milestone/3
+[Historiek]:https://github.com/Roodem/Blackjack/milestone/4
+[Spel Verloop]:https://github.com/Roodem/Blackjack/milestone/2
