@@ -1,1 +1,1 @@
-![eind resultaat](http://i.imgur.com/O1KbS5f.png)
+![game resolve](https://cloud.githubusercontent.com/assets/22815263/20042506/6b3c9042-a47b-11e6-9e79-453d89cc7f75.PNG)
