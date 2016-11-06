@@ -37,7 +37,6 @@
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
-
 * WireFrames
  * [Start Scherm]
  * [Profiel Kiezen]
