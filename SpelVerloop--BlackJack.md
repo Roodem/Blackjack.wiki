@@ -1,4 +1,4 @@
-Overzicht van 1 ronde
+# Overzicht van 1 ronde
 
 Bij het begin van het spel kan je kiezen hoeveel spelers er zullen meedoen, minimum 1 en maximaal 4 spelers.
 
