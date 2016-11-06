@@ -1,1 +1,1 @@
-![Speler Aanmaken](http://i.imgur.com/y0AhUJV.png)
+![speler aanmaken](https://cloud.githubusercontent.com/assets/22815263/20042508/6b3d5ee6-a47b-11e6-962a-265fd96fb286.PNG)
