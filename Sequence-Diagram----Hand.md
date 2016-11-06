@@ -13,9 +13,7 @@ Hand Constructor
 
 ![](http://i.imgur.com/d9zP93g.png)
 
-Hand shuffle()
 
-![](http://i.imgur.com/CzQ53EN.png)
 
 Hand addCard()
 
