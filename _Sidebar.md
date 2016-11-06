@@ -23,7 +23,7 @@
 * Sequence Diagrams
  * Admin Class
    * [Admin : Admin(String, String, icon, String, int)]
- * Deck Class
+ * [Deck Class]
  * Game Class
     * [Game(ArrayList<Player>players)]
     * [Game : cardDistribution()]
@@ -109,3 +109,5 @@
 [Spel Verloop]:https://github.com/Roodem/Blackjack/milestone/2
 
 [hand class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
+
+[Deck Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Deck
