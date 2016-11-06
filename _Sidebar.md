@@ -15,10 +15,6 @@
 * Activity diagrams
  * [Spel Verloop]
  * [Admin Login]
-    * [Admin maakt een nieuw account]
-    * [Admin voegt credits toe]
-    * [Admin Sluit accountbeheer af]
-    * [Admin verwijdert speler]
  * [Historiek/Log]
  * [Gebruiker Login]
 * Sequence Diagrams
@@ -49,7 +45,7 @@
 [Sequence]: https://github.com/myproject/wiki/User-manual
 [Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
 [wireframe]:https://github.com/myproject/wiki/Home
-[Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
+[Admin Login]:https://github.com/Roodem/Blackjack/wiki/Activity-diagram:-Admin-Login
 [Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Historiek
 [SpelVerloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
 [Hand]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
@@ -78,7 +74,6 @@
 
 [ERD diagram]:https://github.com/Roodem/Blackjack/wiki/ERD-schema
 
-[Admin login]:http://i.imgur.com/ExKDvnn.png
 [Admin maakt een nieuw account]:https://i.gyazo.com/536335ca3fb9f59120d9f0f923640e61.png
 [Admin voegt credits toe]:https://i.gyazo.com/90a04d24023e6b14f56aadf0a9037fd7.png
 [Admin Sluit accountbeheer af]:https://i.gyazo.com/b65129c7c5ec3fd448a03c1ae4eb1280.png
