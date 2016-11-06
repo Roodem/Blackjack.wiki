@@ -25,7 +25,7 @@
  * Admin Class
    * [Admin : Admin(String, String, icon, String, int)]
  * [Card Class]
- * Dealer Class
+ * [Dealer Class]
  * [Deck Class]
  * [Game Class]
  * [Hand Class]
@@ -113,3 +113,5 @@
 [Card Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Card
 
 [Klassen Diagram]:https://github.com/Roodem/Blackjack/wiki/Klassen-diagram
+
+[Dealer Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Dealer
