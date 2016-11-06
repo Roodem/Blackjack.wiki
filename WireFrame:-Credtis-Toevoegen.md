@@ -1,1 +1,1 @@
-![credits toevoegen](http://i.imgur.com/y0AhUJV.png)
+![credits wijzigen](https://cloud.githubusercontent.com/assets/22815263/20042493/2e184e72-a47b-11e6-8141-5fd9781e02c2.PNG)
