@@ -5,7 +5,7 @@
  * Gebruikers Beheer
  * Historiek
  * Spel Verloop
-* [Use Deployment Diagrams]
+* [Deployment Diagrams]
 * Use Case Diagrams
  * [Gebruikers]
  * [Spelverloop]
