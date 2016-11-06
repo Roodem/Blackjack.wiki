@@ -25,9 +25,7 @@
  * [Game Class]
  * [Hand Class]
  * [Icon Class]
- * Player Class
-    * [Player : Player(icon : Icon, nickname : String, int : balance)]
-    * [Player : editIcon(icon : String)]
+ * [Player Class]
 * WireFrames
  * [Start Scherm]
  * [Profiel Kiezen]
@@ -111,3 +109,5 @@
 [Admin Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Admin
 
 [Spel Verloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
+
+[Player Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Player
