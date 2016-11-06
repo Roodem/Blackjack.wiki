@@ -1,1 +1,1 @@
-![action, hit en stand](http://i.imgur.com/OIhf7Hf.png)
+![hitstand](https://cloud.githubusercontent.com/assets/22815263/20042507/6b3ca7b2-a47b-11e6-8b8d-44b58af65fa7.PNG)![action, hit en stand](http://i.imgur.com/OIhf7Hf.png)
