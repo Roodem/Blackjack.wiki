@@ -1,1 +1,1 @@
-![startscherm](http://i.imgur.com/USd364x.png)
+![startscherm](https://cloud.githubusercontent.com/assets/22815263/20042509/6b4ecff0-a47b-11e6-9d8b-acbb3547f718.PNG)
