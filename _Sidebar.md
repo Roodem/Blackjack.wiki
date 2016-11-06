@@ -29,7 +29,7 @@
  * [Deck Class]
  * [Game Class]
  * [Hand Class]
- * Icon Class
+ * [Icon Class]
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
@@ -115,3 +115,5 @@
 [Klassen Diagram]:https://github.com/Roodem/Blackjack/wiki/Klassen-diagram
 
 [Dealer Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Dealer
+
+[Icon Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Icon
