@@ -24,15 +24,7 @@
  * Admin Class
    * [Admin : Admin(String, String, icon, String, int)]
  * [Deck Class]
- * Game Class
-    * [Game(ArrayList<Player>players)]
-    * [Game : cardDistribution()]
-    * [Game : dealerHit()]
-    * [Game : dealerStand()]
-    * [Game : playerHit()]
-    * [Game : playerStand()]
-    * [Game : distributePayment()]
-    * [Game : evaluateGame()]
+ * [Game Class]
  * [Hand Class]
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
@@ -111,3 +103,5 @@
 [hand class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
 
 [Deck Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Deck
+
+[Game Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Game
