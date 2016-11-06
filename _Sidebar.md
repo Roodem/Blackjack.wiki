@@ -111,3 +111,5 @@
 [Game Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Game
 
 [Card Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Card
+
+[Klassen Diagram]:https://github.com/Roodem/Blackjack/wiki/Klassen-diagram
