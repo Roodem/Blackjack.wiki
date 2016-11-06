@@ -1,1 +1,1 @@
-![speler verwijderen](http://i.imgur.com/IivIMQf.png)
+![spelerverwijdern](https://cloud.githubusercontent.com/assets/22815263/20042511/6b5067de-a47b-11e6-9683-24a61707ecfd.PNG)
