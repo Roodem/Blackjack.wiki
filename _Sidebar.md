@@ -2,7 +2,7 @@
 * [Home]
 * MileStones
  * InLogin Systeem
- * Gebruikers Beheer
+ * [GebruikerBeheer]
  * Historiek
  * Spel Verloop
 * [Deployment Diagrams]
@@ -101,3 +101,5 @@
 [Start Applicatie]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Start-applicatie
 
 [Deployment Diagrams]:https://github.com/Roodem/Blackjack/wiki/Deployment-Diagram
+
+[GebruikerBeheer]:https://github.com/Roodem/Blackjack/milestone/3
