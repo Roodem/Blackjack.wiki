@@ -4,7 +4,7 @@
  * [InLogin Systeem]
  * [GebruikerBeheer]
  * [Historiek]
- * [Spel Verloop]
+ * [Spel Verloop ]
 * [Deployment Diagrams]
 * [Klassen Diagram]
 * Use Case Diagrams
@@ -92,7 +92,7 @@
 [InLogin Systeem]:https://github.com/Roodem/Blackjack/milestone/1
 [GebruikerBeheer]:https://github.com/Roodem/Blackjack/milestone/3
 [Historiek]:https://github.com/Roodem/Blackjack/milestone/4
-[Spel Verloop]:https://github.com/Roodem/Blackjack/wiki/SpelVerloop--BlackJack
+[Spel Verloop ]:https://github.com/Roodem/Blackjack/wiki/SpelVerloop--BlackJack
 
 [hand class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
 
