@@ -23,9 +23,12 @@
 * Sequence Diagrams
  * Admin Class
    * [Admin : Admin(String, String, icon, String, int)]
+ * [Card Class]
+ * Dealer Class
  * [Deck Class]
  * [Game Class]
  * [Hand Class]
+ * Icon Class
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
@@ -105,3 +108,5 @@
 [Deck Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Deck
 
 [Game Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Game
+
+[Card Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram---Card
