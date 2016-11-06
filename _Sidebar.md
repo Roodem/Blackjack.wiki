@@ -50,7 +50,7 @@
 [Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
 [wireframe]:https://github.com/myproject/wiki/Home
 [Admin Login]:https://github.com/Roodem/Blackjack/wiki/Admin-Login
-[Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Hitoriek
+[Historiek/Log]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Historiek
 [SpelVerloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
 [Hand]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
 [func_eis]:https://github.com/Roodem/Blackjack/wiki/Functionele-vereisten
@@ -86,9 +86,6 @@
 [Admin verwijdert speler]:http://i.imgur.com/cnVgqCV.png
 
 [SpelVerloop]:http://i.imgur.com/1yNrc92.png
-
-[Historiek/Log]:http://i.imgur.com/o9dVnIh.png
-
 [Gebruiker Login]:http://i.imgur.com/WhgPxHb.png
 
 [Gebruikers]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Gebruikers
