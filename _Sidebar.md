@@ -33,7 +33,7 @@
     * [Game : playerStand()]
     * [Game : distributePayment()]
     * [Game : evaluateGame()]
- * Hand Class
+ * [Hand Class]
  * Player Class
     * [Player : Player(icon : Icon, nickname : String, int : balance)]
     * [Player : editIcon(icon : String)]
@@ -107,3 +107,5 @@
 [GebruikerBeheer]:https://github.com/Roodem/Blackjack/milestone/3
 [Historiek]:https://github.com/Roodem/Blackjack/milestone/4
 [Spel Verloop]:https://github.com/Roodem/Blackjack/milestone/2
+
+[hand class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram----Hand
