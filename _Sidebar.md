@@ -22,8 +22,7 @@
  * [Historiek/Log]
  * [Gebruiker Login]
 * Sequence Diagrams
- * Admin Class
-   * [Admin : Admin(String, String, icon, String, int)]
+ * [Admin Class]
  * [Card Class]
  * [Dealer Class]
  * [Deck Class]
@@ -117,3 +116,5 @@
 [Dealer Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Dealer
 
 [Icon Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Icon
+
+[Admin Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Admin
