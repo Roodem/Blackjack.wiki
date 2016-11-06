@@ -100,4 +100,4 @@
 [Spelverloop]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Spelverloop
 [Start Applicatie]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Start-applicatie
 
-[Use Deployment Diagrams]:https://github.com/Roodem/Blackjack/wiki/Deployment-Diagram
+[Deployment Diagrams]:https://github.com/Roodem/Blackjack/wiki/Deployment-Diagram
