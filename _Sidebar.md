@@ -5,6 +5,7 @@
  * Gebruikers Beheer
  * Historiek
  * Spel Verloop
+* [Use Deployment Diagrams]
 * Use Case Diagrams
  * [Gebruikers]
  * [Spelverloop]
@@ -98,3 +99,5 @@
 [Gebruikers]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Gebruikers
 [Spelverloop]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Spelverloop
 [Start Applicatie]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Start-applicatie
+
+[Use Deployment Diagrams]:https://github.com/Roodem/Blackjack/wiki/Deployment-Diagram
