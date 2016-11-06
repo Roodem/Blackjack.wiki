@@ -28,6 +28,7 @@
  * [Player Class]
 * WireFrames
  * [Start Scherm]
+ * [Aantal Spelers]
  * [Profiel Kiezen]
  * [Spel Start]
  * [Player: Action,Hit en Stand]
@@ -57,6 +58,7 @@
 [Speler Aanmaken]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-Speler-Aanmaken
 [Speler Verwijderen]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-speler-verwijderen
 [Credits Toevoegen]:https://github.com/Roodem/Blackjack/wiki/WireFrame:-Credtis-Toevoegen
+[Aantal Spelers]:https://github.com/Roodem/Blackjack/wiki/Aantal-Spelers-Kiezen
 [Game(ArrayList<Player>players)]:https://i.gyazo.com/38d887018550c285e78233d1a120a9e6.png
 [Game : cardDistribution()]:https://i.gyazo.com/e8a85d1f77ef0496952c30fa15a15c5e.png
 [Game : dealerHit()]:https://i.gyazo.com/ae4ce042677a76e03cacc5ee6ccef5ec.png
