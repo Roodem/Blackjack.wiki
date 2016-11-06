@@ -1,1 +1,1 @@
-![profiel Kiezen](http://i.imgur.com/h8mKwEp.png)
+!![profielkeuze](https://cloud.githubusercontent.com/assets/22815263/20042504/6b3a9c38-a47b-11e6-8ed7-cf75090cfa94.PNG)
