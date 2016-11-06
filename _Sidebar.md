@@ -13,7 +13,7 @@
  * [Start applicatie]
 * [ERD diagram]
 * Activity diagrams
- * [SpelVerloop]
+ * [Spel Verloop]
  * [Admin Login]
     * [Admin maakt een nieuw account]
     * [Admin voegt credits toe]
@@ -118,3 +118,5 @@
 [Icon Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Icon
 
 [Admin Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Admin
+
+[Spel Verloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
