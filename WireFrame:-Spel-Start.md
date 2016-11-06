@@ -1,1 +1,1 @@
-![startscherm](https://cloud.githubusercontent.com/assets/22815263/20042509/6b4ecff0-a47b-11e6-9d8b-acbb3547f718.PNG)
+![spelstart](https://cloud.githubusercontent.com/assets/22815263/20042505/6b3c6b3a-a47b-11e6-9d19-f944e9fae773.PNG)
