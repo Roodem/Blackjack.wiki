@@ -7,4 +7,4 @@ Admin voegt credits toe aan speler:<br>
 Admin Sluit accountbeheer af:<br>
 ![](http://i.imgur.com/9Ze3IJ3.png) <br>
 Admin verwijdert speler<br>
-![](http://i.imgur.com/cnVgqCV.png)<br>
+![](http://i.imgur.com/P9lFo1S.png)<br>
