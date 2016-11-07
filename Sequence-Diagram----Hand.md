@@ -19,3 +19,8 @@ Hand addCard()
 
 ![](http://i.imgur.com/okvzF68.png)
 
+Hand calculateValue()
+
+![image](https://cloud.githubusercontent.com/assets/22815263/20077990/0704262a-a53f-11e6-96e0-f23336851b49.png)
+
+
