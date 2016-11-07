@@ -23,4 +23,9 @@ Hand calculateValue()
 
 ![image](https://cloud.githubusercontent.com/assets/22815263/20077990/0704262a-a53f-11e6-96e0-f23336851b49.png)
 
+evaluatestatus()
+
+![image](https://cloud.githubusercontent.com/assets/22815263/20078092/73edc890-a53f-11e6-9e8d-736dd26fe873.png)
+
+
 
