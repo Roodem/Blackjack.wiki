@@ -1,5 +1,6 @@
 # BlackJack
 * [Home]
+* [Functionele Vereisten]
 * MileStones
  * [InLogin Systeem]
  * [GebruikerBeheer]
@@ -41,6 +42,7 @@
 
 [home]:https://github.com/Roodem/Blackjack/wiki
 [MileStones]: https://github.com/myproject/wiki/Technical-documentation
+[Functionele Vereisten]:https://github.com/Roodem/Blackjack/wiki/Functionele-vereisten
 [Sequence]: https://github.com/myproject/wiki/User-manual
 [Activity]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram
 [wireframe]:https://github.com/myproject/wiki/Home
