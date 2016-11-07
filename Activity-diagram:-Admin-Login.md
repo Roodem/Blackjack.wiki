@@ -1,7 +1,7 @@
 Admin login:<br>
 ![](http://i.imgur.com/ExKDvnn.png)<br>
 Admin maakt een nieuwe speler aan:<br>
-![](http://i.imgur.com/6nfNwxZ.png)<br>
+![](http://i.imgur.com/tbVuYng.png)<br>
 Admin voegt credits toe aan speler:<br>
 ![](https://i.gyazo.com/90a04d24023e6b14f56aadf0a9037fd7.png)<br>
 Admin Sluit accountbeheer af:<br>
