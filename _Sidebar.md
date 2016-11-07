@@ -117,4 +117,4 @@
 [Spel Verloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
 
 [Player Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Player
-[Inlog]:
+[Inlog]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Inlog
