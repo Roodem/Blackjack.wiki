@@ -12,6 +12,7 @@
  * [Gebruikers]
  * [Spelverloop]
  * [Start applicatie]
+ * [Inlog]
 * [ERD diagram]
 * Activity diagrams
  * [Spel Verloop]
@@ -116,3 +117,4 @@
 [Spel Verloop]:https://github.com/Roodem/Blackjack/wiki/Activity-Diagram:-Spelverloop
 
 [Player Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Player
+[Inlog]:
