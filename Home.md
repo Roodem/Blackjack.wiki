@@ -1,3 +1,5 @@
+![foto](http://www.voodooboogie.be/wp-content/uploads/2014/03/black-jack.jpg)
+<br>
 Om ons spel zo kindvriendelijk mogelijk te maken hebben we enkele aangepaste regels die we hieronder vermelden, alsook de manier hoe winst of verlies zal verdeelt worden alsook de puntentelling.
 Er werd van ons verwacht dat het spel niet te ingewikkeld was en gemakkelijk maar ook snel kon begrepen worden door uw kind.
 
