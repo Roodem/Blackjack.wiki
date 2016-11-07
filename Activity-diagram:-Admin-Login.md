@@ -1,5 +1,5 @@
 Admin login:<br>
-![](http://i.imgur.com/ExKDvnn.png)<br>
+![](http://i.imgur.com/Gc3lVRU.png)<br>
 Admin maakt een nieuwe speler aan:<br>
 ![](http://i.imgur.com/tbVuYng.png)<br>
 Admin voegt credits toe aan speler:<br>
