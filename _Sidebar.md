@@ -28,6 +28,7 @@
  * [Hand Class]
  * [Icon Class]
  * [Player Class]
+ * [InlogSysteem]
 * WireFrames
  * [Start Scherm]
  * [Aantal Spelers]
@@ -118,3 +119,4 @@
 
 [Player Class]:https://github.com/Roodem/Blackjack/wiki/Sequence-Diagram-Player
 [Inlog]:https://github.com/Roodem/Blackjack/wiki/Use-case:-Inlog
+[InlogSysteem]:https://github.com/Roodem/Blackjack/wiki/Sequence-Login
