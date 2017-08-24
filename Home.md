@@ -1,4 +1,4 @@
-![foto](https://www.ammazzacasino.com/en/wp-content/uploads/2014/10/online-blackjack.jpg)
+![foto](https://i.gyazo.com/46082a578351731192e5e2dda3577380.png)
 
 
 
